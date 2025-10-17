@@ -1,0 +1,79 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <title>ListyCity JavaDocs</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <style>
+        body { font-family: "Segoe UI", sans-serif; margin: 40px; background-color: #fafafa; color: #222; }
+        h1 { border-bottom: 2px solid #444; padding-bottom: 6px; }
+        h2 { color: #333; }
+        ul { list-style-type: none; padding-left: 0; }
+        li { margin: 6px 0; }
+        .class-summary { margin-top: 20px; }
+        .signature { font-family: monospace; color: #333; }
+        .desc { margin-left: 20px; }
+    </style>
+</head>
+<body>
+<h1>Package com.example.listycity</h1>
+<p><b>Generated manually for CMPUT 301 Lab 6 (JavaDoc simulation)</b></p>
+
+<div class="class-summary">
+    <h2>Class City</h2>
+    <p><i>Represents a city with a name and province.</i></p>
+    <div class="signature">public class City implements Comparable&lt;City&gt;</div>
+    <div class="desc">
+        <ul>
+            <li><b>Fields:</b> String city, String province</li>
+            <li><b>Constructor:</b> City(String city, String province)</li>
+            <li><b>Methods:</b>
+                <ul>
+                    <li>String getCity()</li>
+                    <li>String getProvince()</li>
+                    <li>int compareTo(City o)</li>
+                    <li>boolean equals(Object obj)</li>
+                    <li>int hashCode()</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<div class="class-summary">
+    <h2>Class CityList</h2>
+    <p><i>Manages a list of City objects and provides operations on them.</i></p>
+    <div class="signature">public class CityList</div>
+    <div class="desc">
+        <ul>
+            <li><b>Fields:</b> List&lt;City&gt; cities</li>
+            <li><b>Methods:</b>
+                <ul>
+                    <li>void add(City city)</li>
+                    <li>List&lt;City&gt; getCities()</li>
+                    <li>boolean hasCity(City city)</li>
+                    <li>void delete(City city)</li>
+                    <li>int countCities()</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<div class="class-summary">
+    <h2>Class MainActivity</h2>
+    <p><i>Default Android activity entry point (no business logic relevant to lab).</i></p>
+    <div class="signature">public class MainActivity extends AppCompatActivity</div>
+    <div class="desc">
+        <ul>
+            <li><b>Method:</b> protected void onCreate(Bundle savedInstanceState)</li>
+        </ul>
+    </div>
+</div>
+
+<hr>
+<p style="font-size: 0.9em; color: #666;">
+    &copy; 2025 University of Alberta – CMPUT 301 Lab 6. Simulated JavaDoc output.
+</p>
+</body>
+</html>
